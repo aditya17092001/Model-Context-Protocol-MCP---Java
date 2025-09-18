@@ -65,9 +65,9 @@ public class PostService {
 			    .findFirst();
 	
 		if (matchedBlog.isPresent()) {
-	        String content = matchedBlog.get().content() + ", Author is: "+matchedBlog.get().author().name() +", Created at: "+matchedBlog.get().date();
-	        System.out.println(content);
-	        return content;
+//	        String content = matchedBlog.get().content() + ", Author is: "+matchedBlog.get().author().name() +", Created at: "+matchedBlog.get().date();
+//	        System.out.println(matchedBlog.get());
+	        return matchedBlog.get().toString();
 	    } else {
 	        return "Blog post not found for keyword: " + post;
 	    }
